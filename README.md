@@ -1,23 +1,7 @@
 # lucas duarte
 
-dev fullstack e estudante do curso técnico integrado em informática para internet no ifrn campus natal-central.
+i'm a software developer currently studying web development at ifrn, brazil.
 
-trabalho com desenvolvimento web, documentação técnica e organização em projetos acadêmicos, principalmente em cima de python, django, javascript, html, css, node.js e sqlite.
+my main interests are frontend development, software architecture and developer tooling. i mostly work with javascript and python, building web applications, browser extensions and small tools.
 
-## tecnologias que uso com mais frequência
-
-- python
-- django
-- html e css
-- tailwindcss
-- javascript
-- node.js
-- vite
-- bun
-- sqlite
-
-## interesses
-
-- desenvolvimento web
-- banco de dados
-- arquitetura de software
+i care about code quality, with an emphasis on readable code, meaningful tests, clear documentation and long-term maintainability.
