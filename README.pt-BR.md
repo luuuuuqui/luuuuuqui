@@ -1,6 +1,6 @@
 # lucas duarte
 
-[ [english](README.md) · **português** ]
+[english](README.md) · `português`
 
 sou desenvolvedor full-stack e estudante do curso técnico integrado em informática para internet no ifrn, campus natal-central. atualmente, estou em busca de um estágio.
 
