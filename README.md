@@ -1,6 +1,6 @@
 # lucas duarte
 
-🇬🇧 **english** · 🇧🇷 [português](README.pt-BR.md)
+[ **english** · [português](README.pt-BR.md) ]
 
 i'm a full-stack developer studying web development at ifrn in natal, brazil. i'm currently looking for an internship.
 
